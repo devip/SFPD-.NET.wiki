@@ -56,3 +56,4 @@ Fichier .hbs == Templates
 
 ![https://github.com/devip/SFPD-.NET/blob/master/inCode.png](https://github.com/devip/SFPD-.NET/blob/master/inCode.png)				
 
+![Ref in solution](https://github.com/devip/SFPD-.NET/blob/master/refs-in-solution.png)
