@@ -46,8 +46,13 @@ A faire :
 	- REMARQUE : Je garde la validation poureffet utile
 	
 ***
+Regarder sur internet l’utilisation de handlebar.js : https://handlebarsjs.com/
+> 
+Fichier .hbs == Templates
 	
-![https://github.com/devip/SFPD-.NET/blob/master/handelbarsn-hbs.png](https://github.com/devip/SFPD-.NET/blob/master/handelbarsn-hbs.png)				
+![https://github.com/devip/SFPD-.NET/blob/master/handelbarsn-hbs.png](https://github.com/devip/SFPD-.NET/blob/master/handelbarsn-hbs.png)	
+			
 ![https://github.com/devip/SFPD-.NET/blob/master/commits.png](https://github.com/devip/SFPD-.NET/blob/master/commits.png)				
+
 ![https://github.com/devip/SFPD-.NET/blob/master/inCode.png](https://github.com/devip/SFPD-.NET/blob/master/inCode.png)				
 
