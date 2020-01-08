@@ -45,6 +45,7 @@ A faire :
 				□ Ajouter dans oracle
 	- REMARQUE : Je garde la validation poureffet utile
 	
-		
+***
+	
 				
 
